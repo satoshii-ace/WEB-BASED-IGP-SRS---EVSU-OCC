@@ -1,48 +1,65 @@
-📊 WEB-BASED IGP Sales Report System (SRS)
-Eastern Visayas State University – Ormoc City Campus (EVSU-OCC)
+# 📊 WEB-BASED IGP Sales Report System (SRS)  
+### Eastern Visayas State University – Ormoc City Campus (EVSU-OCC)
 
-📌 Overview
+---
 
-The Web-Based IGP Sales Report System (SRS) is a centralized platform designed to efficiently manage, record, and analyze sales transactions within the Income Generating Projects (IGP) of EVSU-Ormoc City Campus.
+## 📌 Overview  
+The **Web-Based IGP Sales Report System (SRS)** is a centralized platform designed to efficiently manage, record, and analyze sales transactions within the Income Generating Projects (IGP) of EVSU-Ormoc City Campus.  
 
-The system aims to streamline the recording process, improve data accuracy, and provide actionable insights through analytics and reporting tools.
+The system streamlines the recording process, improves data accuracy, and provides actionable insights through analytics and reporting tools.
 
-🚀 Features
-🔹 Transaction Management
-Record daily sales transactions in the IGP
-Store and organize transaction data securely
-Easy-to-use interface for staff
-🔹 Analytics Dashboard
-Visual representation of sales performance
-Summary of daily, weekly, and monthly sales
-Helps in decision-making and trend analysis
-🔹 Report Generation
-Generate monthly sales reports
-Export reports in Excel format (.xlsx)
-Ready for submission and documentation
-🔹 User Roles
-Admin
-Full system access
-Manage reports and monitor analytics
-Staff
-Input and manage transaction records
+---
 
-🛠️ Tech Stack
-Layer	Technology
-Frontend	HTML, Tailwind CSS
-Backend	PHP
-Database	MySQL (or any relational database)
-Export Tool	Excel file generation (PHP-based libraries)
+## 🚀 Features  
 
-⚙️ System Workflow
-Staff logs into the system
-Records daily IGP transactions
-Data is stored in the database
-System processes and displays analytics
-Admin/Staff generates monthly reports
-Reports can be exported as Excel files
+### 🔹 Transaction Management  
+- Record daily sales transactions  
+- Store and organize transaction data  
+- User-friendly interface for staff  
 
-📁 Project Structure (Sample)
+### 🔹 Analytics Dashboard  
+- Visual representation of sales performance  
+- Summary of daily, weekly, and monthly sales  
+- Supports decision-making and trend analysis  
+
+### 🔹 Report Generation  
+- Generate monthly sales reports  
+- Export reports in Excel format (.xlsx)  
+- Ready for submission and documentation  
+
+### 🔹 User Roles  
+- **Admin**  
+  - Full system access  
+  - Manage reports and analytics  
+- **Staff**  
+  - Record and manage transactions  
+
+---
+
+## 🛠️ Tech Stack  
+
+| Layer        | Technology |
+|-------------|-----------|
+| Frontend    | HTML, Tailwind CSS |
+| Backend     | PHP |
+| Database    | MySQL |
+| Export Tool | PHP Excel Libraries |
+
+---
+
+## ⚙️ System Workflow  
+
+1. Staff logs into the system  
+2. Records daily transactions  
+3. Data is stored in the database  
+4. System processes and displays analytics  
+5. Admin/Staff generates monthly reports  
+6. Reports are exported as Excel files  
+
+---
+
+## 📁 Project Structure  
+
 /project-root
 │── /assets
 │── /components
@@ -53,30 +70,44 @@ Reports can be exported as Excel files
 │── index.php
 │── README.md
 
-📈 Purpose
-This system was developed to:
 
-Improve efficiency in recording IGP sales
-Reduce manual errors in reporting
-Provide real-time insights into sales performance
-Simplify report generation for administrative use
+---
 
-🔐 Security Considerations
-User authentication and authorization
-Data validation and sanitization
-Secure handling of database transactions
+## 📈 Purpose  
 
-🧑‍💻 Developers
-Torres, Ashley Clint L.
-Opsimar, Jhon Dhave 
-Cabillo, Albert Xyron
-Serato, Chester 
+- Improve efficiency in recording IGP sales  
+- Reduce manual errors  
+- Provide real-time sales insights  
+- Simplify report generation  
 
-📌 Future Enhancements
-Real-time notifications
-Multi-branch support
-Advanced analytics and forecasting
-Role-based access control improvements
-📄 License
+---
+
+## 🔐 Security  
+
+- User authentication and authorization  
+- Input validation and sanitization  
+- Secure database handling  
+
+---
+
+## 🧑‍💻 Developers  
+
+- Torres, Ashley Clint   
+- Opsimar, Jhon Dhave
+- Cabillo, Albert Xyron
+- Serato, Chester  
+
+---
+
+## 📌 Future Enhancements  
+
+- Real-time notifications  
+- Multi-branch support  
+- Advanced analytics and forecasting  
+- Improved role-based access control  
+
+---
+
+## 📄 License  
 
 This project is developed for academic purposes at EVSU-Ormoc City Campus.
